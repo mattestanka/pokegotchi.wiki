@@ -1,0 +1,1 @@
+*Pokégotchi is an unofficial, free, non-commercial fan project not affiliated with Nintendo, Creatures Inc., GAME FREAK inc., or The Pokémon Company. See [Credits & Disclaimers](Credits-and-Disclaimers).*
